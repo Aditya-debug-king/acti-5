@@ -1,0 +1,14 @@
+body {
+  background-color: #1f2235;
+  font-family: "Roboto Slab", serif;
+}
+
+.about {
+  background-color: #313552;
+  border-radius: 0.5rem;
+  margin-top: 3rem;
+}
+
+.m-heading {
+  font-family: "Barlow Semi Condensed", sans-serif;
+}
